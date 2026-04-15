@@ -1,0 +1,83 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container {
+    margin: 0 auto;
+    max-width: 1200px;
+}
+.title {
+    font-family: 'Gilroy', sans-serif;
+    color: black;
+    font-weight: 700;
+    font-size: 48px;
+}
+.box {
+    display: grid;
+    gap: 5px;
+    margin: 0 auto;
+    text-align: center;
+    justify-content: center;
+    margin-top: 250px;
+}
+#mail {
+    margin-top: 38px;
+    width: 438px;
+    height: 56px;
+    border-radius: 10px;
+    opacity: 1px;
+    color: black;
+    font-family: 'Gilroy';
+    font-weight: 600px;
+    font-size: 16px;
+}
+
+#password {
+    width: 438px;
+    height: 56px;
+    border-radius: 10px;
+    opacity: 1px;
+    color: black;
+    font-family: 'Gilroy';
+    font-weight: 600px;
+    font-size: 16px;
+    text-align: left;
+    padding-right: 10px;
+}
+.btn-box {
+    width: 438px;
+    height: 56px;
+    border-radius: 10px;
+    opacity: 1px;
+    background-color: #0047FF;
+    color: white;
+    font-family: 'Gilroy';
+    font-weight: 600px;
+    font-size: 18px;
+}
+
+.next {
+    align-items: center;
+    font-family: 'Gilroy';
+    font-weight: 700px;
+    font-size: 18px;
+    color: #0047FF;
+    margin-top: 32px;
+    text-decoration: none;
+}
+/* @font-face {
+    font-family: 'Gilroy';
+    src: url('https://cdn.jsdelivr.net/gh/repalash/gilroy-free-webfont/Gilroy-Light.woff2') format('woff2'),
+        url('https://cdn.jsdelivr.net/gh/repalash/gilroy-free-webfont/Gilroy-Light.woff') format('woff');
+    font-weight: 300;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Gilroy';
+    src: url('https://cdn.jsdelivr.net/gh/repalash/gilroy-free-webfont/Gilroy-ExtraBold.woff2') format('woff2'),
+        url('https://cdn.jsdelivr.net/gh/repalash/gilroy-free-webfont/Gilroy-ExtraBold.woff') format('woff');
+    font-weight: 800;
+    font-style: normal;
+} */

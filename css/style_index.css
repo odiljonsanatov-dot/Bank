@@ -1,0 +1,25 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    margin: 0 auto;
+}
+
+.box {
+    width: 1520px;
+    height: 70px;
+    opacity: 1px;
+    background-color: #F0F0F0;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.menu-box {
+    text-decoration: none;
+    color: black;
+    margin-left: 10px;
+}
